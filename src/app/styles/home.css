@@ -1,0 +1,76 @@
+.hero-img-container {
+  z-index: 0;
+}
+
+.hero-img-container img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+.header-text {
+  position: relative;
+  z-index: 1;
+  color: white;
+}
+
+.header-content {
+  margin-top: 2em;
+  padding: 1em;
+}
+
+.header-content h1 {
+  font-size: 3em;
+}
+
+.header-moto {
+  margin-top: 2em;
+  font-weight: 500;
+  letter-spacing: 1px;
+}
+
+.explore-btn {
+  background-color: white;
+  color: black;
+  border: none;
+  margin-top: 1em;
+  font-weight: 600;
+  padding: 1em 2em;
+  font-size: 0.9em;
+  border-radius: 9px;
+}
+
+@media (min-width: 700px) {
+  .header-content {
+    width: 90%;
+  }
+
+  .header-moto {
+    width: 80%;
+  }
+
+  .explore-btn {
+    margin-top: 2em;
+  }
+}
+
+@media (min-width: 900px) {
+  .header-content {
+    padding: 2em;
+  }
+
+  .header-content h1 {
+    font-size: 4em;
+  }
+
+  .explore-btn {
+    margin-top: 3em;
+  }
+}
+
+@media (min-width: 1000px) {
+  .header-content {
+    padding: 3em;
+    width: 70%;
+  }
+}
